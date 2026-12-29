@@ -1,0 +1,45 @@
+:root{--ink:#223144;--muted:#647384;--accent:#145d68;--paper:#f5f7f7;--white:#fff;--line:#dce4e5}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.75 system-ui,-apple-system,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+a{color:var(--accent);text-decoration-thickness:.08em;text-underline-offset:.2em;overflow-wrap:anywhere}
+a:focus-visible,input:focus-visible{outline:3px solid #d09335;outline-offset:3px}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.top{max-width:1220px;margin:auto;padding:24px 28px;display:flex;gap:28px;align-items:center;justify-content:space-between}
+.brand{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);white-space:nowrap;line-height:1.25}
+.brand strong{font-size:24px;letter-spacing:.07em}
+.brand span{font-size:11px;letter-spacing:.12em;margin-top:5px;color:var(--muted)}
+nav{display:flex;gap:5px 14px;flex-wrap:wrap;justify-content:flex-end}
+nav a{font-size:14px;font-weight:600;padding:5px 2px;text-decoration:none;color:#49586a}
+nav a[aria-current]{color:var(--accent);border-bottom:2px solid var(--accent)}
+main{max-width:1040px;margin:0 auto;padding:44px 28px 58px}
+.pagehead{margin:0 0 24px;border-top:5px solid var(--accent);padding:24px 0 0}
+h1{font-size:clamp(29px,4.5vw,43px);line-height:1.25;margin:0 0 10px;font-weight:750;letter-spacing:.02em}
+.lead{color:var(--muted);font-size:19px;margin:0 0 16px}
+.eyebrow{font-size:11px;letter-spacing:1.6px;font-weight:700;color:var(--accent);margin:16px 0 7px}
+article{background:white;border:1px solid var(--line);border-radius:12px;padding:clamp(18px,4vw,36px);overflow-wrap:break-word}
+.content-block+.content-block{border-top:1px solid var(--line);margin-top:24px;padding-top:18px}
+h2{font-size:22px;color:var(--accent);line-height:1.4;border-bottom:1px solid var(--line);padding-bottom:8px;margin:32px 0 14px}
+article h2:first-child{margin-top:0}
+h3{font-size:19px;color:var(--accent)}
+p{margin:.55em 0 1.05em}
+article p{line-height:1.8}
+figure{margin:18px 0;max-width:670px}
+img{display:block;max-width:100%;height:auto;border-radius:7px}
+table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:10px}
+.quicklinks{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 2px}
+.quicklinks a{background:var(--accent);color:white;padding:10px 16px;text-decoration:none;border-radius:7px;font-weight:600;font-size:14px}
+footer{max-width:1040px;margin:0 auto;padding:15px 28px 35px;color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;border-top:1px solid var(--line)}
+.searchlabel{display:block;color:var(--muted);font-size:14px;font-weight:600}
+input{background:white;width:100%;max-width:550px;border:1px solid #a9b9ba;padding:12px;border-radius:6px;font:inherit}
+#search-count{font-size:13px;color:var(--muted);margin:8px 0}
+.embed-link{background:#eef5f5;padding:12px 15px;border-radius:6px}
+.skip{position:absolute;left:-10000px}.skip:focus{left:10px;top:8px;background:white;padding:12px;z-index:10}
+[hidden]{display:none!important}
+@media(max-width:720px){.top{padding:18px;display:block}.brand{margin-bottom:16px}nav{justify-content:flex-start;gap:4px 14px}main{padding:28px 16px 40px}footer{padding:15px 16px 30px}article{border-radius:8px}.pagehead{padding-top:18px}}
+@media(prefers-reduced-motion:no-preference){a:hover{color:#0d3d45}.quicklinks a:hover{color:white;background:#0d3d45}}
+.homehead{display:grid;grid-template-columns:minmax(0,1fr) 180px;grid-template-rows:auto auto auto 1fr;gap:1px 30px;align-items:start}
+.homehead h1,.homehead .eyebrow,.homehead .lead,.homehead .quicklinks{grid-column:1}
+.homehead .profile-photo{grid-column:2;grid-row:1/5;margin:0;align-self:center}
+.profile-photo img{aspect-ratio:1/1;object-fit:cover;box-shadow:0 8px 22px #20304420}
+@media(max-width:600px){.homehead{grid-template-columns:minmax(0,1fr) 98px;gap:0 14px}.homehead .quicklinks{grid-column:1/-1}.homehead .profile-photo{grid-row:1/4}}
